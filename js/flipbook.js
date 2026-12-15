@@ -1,5 +1,5 @@
 (function () {
-  var base = 'https://cdn.dhl-expresss.com/p_ideas/dark_tower/Dark%20Tower%20(USA)%20(Proto)_';
+  var base = 'https://pub-cfcdc3013eb946ad84cdeb07c6964878.r2.dev/p_ideas/dark_tower/Dark%20Tower%20(USA)%20(Proto)_';
   var frames = [
     '002','003','004','005','006','007','008','009','010',
     '011','012','013','014','015','016','017','018','019',
@@ -14,7 +14,7 @@
 })();
 
 (function () {
-  var base2 = 'https://cdn.dhl-expresss.com/p_ideas/msdos/';
+  var base2 = 'https://pub-cfcdc3013eb946ad84cdeb07c6964878.r2.dev/p_ideas/msdos/';
   var img2 = document.getElementById('flipbook2');
   var i2 = 1;
   setInterval(function () {
