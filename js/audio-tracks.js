@@ -20,7 +20,7 @@ window.AUDIO_LISTS = [
         url: "https://pub-cfcdc3013eb946ad84cdeb07c6964878.r2.dev/webamp/DHL%E5%BF%AB%E9%80%92%20-%20Chanel%20Babe.mp3",
         soundcloud: "https://soundcloud.com/dhl-expresss/chanel-bebe",
         description:
-          'A song about there being no spectrum, only two poles: either you wear Chanel or you become a nun, voice: <a href="https://www.instagram.com/alisabolshiesiski/" target="_blank" rel="noopener">@alisabolshiesiski</a>.',
+          'CHANEL BEBE is about a world with no spectrum, only two poles: either you wear Chanel or you become a nun, voice: <a href="https://www.instagram.com/alisabolshiesiski/" target="_blank" rel="noopener">@alisabolshiesiski</a>.',
       },
       {
         title: "Ektachrome 01",
