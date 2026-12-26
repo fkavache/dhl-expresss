@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio | DHL快递</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/audio.css">
+</head>
+<body id="audio-page">
+  <script src="js/header.js"></script>
+  <script src="js/audio-tracks.js"></script>
+
+  <main class="explore-content">
+    <h1 class="explore-title">Audio</h1>
+    <p class="audio-intro">
+      Audio experiments made while working on video projects, and some made outside of them.
+    </p>
+
+    <div id="webamp-container">
+      <div id="webamp-anchor"></div>
+    </div>
+
+    <div id="audio-track-list"></div>
+  </main>
+
+  <script src="js/audio-list.js"></script>
+  <script type="module">
+    import Webamp from "https://unpkg.com/webamp@2.3.1";
+    const isDesktopScreen = window.matchMedia("(min-width: 769px)").matches;
+
+    // Tracks come from js/audio-tracks.js.
+    const webamp = new Webamp({
+      enableDoubleSizeMode: isDesktopScreen,
+      windowLayout: {
+        main: { position: { top: 0, left: 0 } },
+        equalizer: {
+          position: { top: isDesktopScreen ? 232 : 116, left: 0 },
+        },
+      },
+      initialSkin: {
+        url: "https://pub-cfcdc3013eb946ad84cdeb07c6964878.r2.dev/webamp/Winamp5_Classified_v5.5.wsz",
+      },
+      initialTracks: window.AUDIO_TRACKS.map((t) => ({
+        metaData: { artist: window.AUDIO_ARTIST, title: t.title },
+        url: t.url,
+      })),
+    });
+
+    // The track list plays its tracks through Winamp.
+    window.audioList.connect(webamp);
+    webamp
+      .renderInto(document.getElementById("webamp-anchor"))
+      .then(() => window.audioList.enable());
+  </script>
+</body>
+</html>

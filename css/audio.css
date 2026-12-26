@@ -1,0 +1,147 @@
+/* Audio page */
+
+.audio-intro {
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+/* Winamp (container sizes come from style.css) */
+#audio-page #webamp-container {
+  margin-bottom: 40px;
+}
+
+/* Hide "Exit" in the Webamp context menu */
+#audio-page #webamp-context-menu .context-menu > li:nth-child(7) {
+  display: none !important;
+}
+
+/* Track list */
+.audio-list + .audio-list {
+  margin-top: 40px;
+}
+
+.audio-list-title {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.audio-track {
+  border-top: 1px solid #efefef;
+  padding: 10px 0;
+}
+
+.audio-track:last-child {
+  border-bottom: 1px solid #efefef;
+}
+
+.audio-track-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.audio-track-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #284a89;
+  cursor: pointer;
+}
+
+.audio-track-play:disabled {
+  opacity: 0.4;
+  cursor: wait;
+}
+
+.audio-track-play svg {
+  pointer-events: none;
+}
+
+.audio-track-play:focus-visible {
+  outline: 2px solid #333333;
+  outline-offset: 2px;
+}
+
+.audio-track-num {
+  color: #999999;
+  font-variant-numeric: tabular-nums;
+}
+
+.audio-track-title {
+  flex: 1;
+}
+
+.audio-track.is-current .audio-track-title {
+  color: #284a89;
+}
+
+.audio-track-time {
+  color: #999999;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Own progress line, off because Winamp has its own seek bar
+.audio-track-progress {
+  margin: 8px 0 2px 38px;
+  height: 3px;
+  background: #efefef;
+  cursor: pointer;
+}
+
+.audio-track-progress[hidden] {
+  display: none;
+}
+
+.audio-track-bar {
+  width: 0;
+  height: 100%;
+  background: #284a89;
+}
+*/
+
+.audio-track .audio-track-details {
+  padding-top: 6px;
+  padding-left: 38px;
+}
+
+.audio-track-details .description-summary {
+  font-size: 13px;
+  font-weight: 400;
+  color: #666666;
+}
+
+.audio-track-details .description-summary::before {
+  width: 14px;
+  font-weight: 400;
+}
+
+.audio-track-details .description-text {
+  font-size: 15px;
+  padding-top: 6px;
+}
+
+.audio-track-details .description-text a {
+  color: #0000ee;
+}
+
+.audio-track-sc {
+  display: inline-flex;
+  align-items: center;
+  color: #999999;
+  transition: color 0.2s;
+}
+
+.audio-track-sc:hover,
+.audio-track-sc:focus-visible {
+  color: #ff5500;
+}
