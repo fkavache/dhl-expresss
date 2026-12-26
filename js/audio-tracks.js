@@ -12,7 +12,7 @@ window.AUDIO_LISTS = [
         url: "https://pub-cfcdc3013eb946ad84cdeb07c6964878.r2.dev/webamp/DHL%E5%BF%AB%E9%80%92%20-%20Prostitute%20%2382.mp3",
         soundcloud: "https://soundcloud.com/dhl-expresss/prostitute-82",
         description:
-          "The first time I tried using my own voice. Based on a true story.",
+          "This track is about a prostitute who can't remember her name, just the number 82.",
       },
       {
         title: "CHANEL BEBE",
